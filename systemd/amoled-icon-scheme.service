@@ -1,0 +1,6 @@
+[Unit]
+Description=Switch white AMOLED system icons to black on light KDE Plasma schemes
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/amoled-icon-scheme.py

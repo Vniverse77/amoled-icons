@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g transform="translate(1.220,-0.072) scale(9.918565)">
+    <path fill="#F97316" fill-rule="evenodd" d="M 16.00,12.00 H 38.00 A 8.00,8.00 0 0 1 46.00,20.00 V 64.00 A 8.00,8.00 0 0 1 38.00,72.00 H 16.00 A 8.00,8.00 0 0 1 8.00,64.00 V 20.00 A 8.00,8.00 0 0 1 16.00,12.00 Z M 27,24 L 33,33 H 29.5 V 55 H 24.5 V 33 H 21 Z"/><rect x="16" y="75" width="22" height="14" rx="2.5" fill="none" stroke="#F97316" stroke-width="4.5"/><path fill="#F97316" fill-rule="evenodd" d="M 50,19.26 A 33,33 0 1 1 50,80.74 V 19.26 Z M 73.00,50.00 A 11.00,11.00 0 1 0 51.00,50.00 A 11.00,11.00 0 1 0 73.00,50.00 Z"/>
+  </g>
+</svg>

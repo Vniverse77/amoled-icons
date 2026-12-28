@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch the KDE Plasma color scheme and switch light-mode AMOLED icons
+
+[Path]
+PathChanged=%h/.config/kdeglobals
+
+[Install]
+WantedBy=default.target

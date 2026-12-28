@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "style": "transparent-single-brand-color",
+  "dark_suffix": "-amoled",
+  "light_suffix": "-amoled-light",
+  "icons": [
+    {
+      "stem": "alacritty",
+      "desktop_ids": [
+        "Alacritty.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "ark",
+      "desktop_ids": [
+        "org.kde.ark.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "audacity",
+      "desktop_ids": [
+        "audacity.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "blender",
+      "desktop_ids": [
+        "blender.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "brave",
+      "desktop_ids": [
+        "brave-browser.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "btop",
+      "desktop_ids": [
+        "btop.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "btrfs-assistant",
+      "desktop_ids": [
+        "btrfs-assistant.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cachy-update",
+      "desktop_ids": [
+        "arch-update.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cachyos-eac-boot",
+      "desktop_ids": [
+        "cachyos-eac-boot.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cachyos-hello",
+      "desktop_ids": [
+        "cachyos-hello.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cachyos-kernel-manager",
+      "desktop_ids": [
+        "org.cachyos.KernelManager.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cachyos-pi",
+      "desktop_ids": [
+        "cachyos-pi.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "call-of-juarez-gunslinger",
+      "desktop_ids": [
+        "Call of Juarez Gunslinger.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "chatgpt",
+      "desktop_ids": [
+        "chatgpt.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "claude",
+      "desktop_ids": [
+        "com.anthropic.Claude.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cloudflare-one",
+      "desktop_ids": [
+        "com.cloudflare.WarpTaskbar.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cmake",
+      "desktop_ids": [
+        "cmake-gui.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "cups",
+      "desktop_ids": [
+        "cups.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "detroit-become-human",
+      "desktop_ids": [
+        "Detroit Become Human.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "discord",
+      "desktop_ids": [
+        "discord.desktop",
+        "com.discordapp.Discord.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "discord-screenaudio",
+      "desktop_ids": [
+        "de.shorsh.discord-screenaudio.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "dolphin",
+      "desktop_ids": [
+        "org.kde.dolphin.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "easy-effects",
+      "desktop_ids": [
+        "com.github.wwmm.easyeffects.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "emoji-selector",
+      "desktop_ids": [
+        "org.kde.plasma.emojier.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "epic-games",
+      "desktop_ids": [
+        "epic-games-launcher.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "filelight",
+      "desktop_ids": [
+        "org.kde.filelight.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "firefox",
+      "desktop_ids": [
+        "firefox.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "grok-bot",
+      "desktop_ids": [
+        "grok-bot.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "gwenview",
+      "desktop_ids": [
+        "org.kde.gwenview.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "haruna",
+      "desktop_ids": [
+        "org.kde.haruna.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "heimdall",
+      "desktop_ids": [
+        "heimdall.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "impression",
+      "desktop_ids": [
+        "io.gitlab.adhami3310.Impression.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "info-center",
+      "desktop_ids": [
+        "org.kde.kinfocenter.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "kate",
+      "desktop_ids": [
+        "org.kde.kate.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "kcalc",
+      "desktop_ids": [
+        "org.kde.kcalc.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "kde-connect",
+      "desktop_ids": [
+        "org.kde.kdeconnect.app.desktop",
+        "org.kde.kdeconnect.sms.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "kdenlive",
+      "desktop_ids": [
+        "org.kde.kdenlive.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "konsole",
+      "desktop_ids": [
+        "org.kde.konsole.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "krdc",
+      "desktop_ids": [
+        "org.kde.krdc.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "kwalletmanager",
+      "desktop_ids": [
+        "org.kde.kwalletmanager.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "kwrite",
+      "desktop_ids": [
+        "org.kde.kwrite.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "limine-snapper-restore",
+      "desktop_ids": [
+        "limine-snapper-restore.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "localsend",
+      "desktop_ids": [
+        "localsend.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "lstopo",
+      "desktop_ids": [
+        "lstopo.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "meld",
+      "desktop_ids": [
+        "org.gnome.Meld.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "menu-editor",
+      "desktop_ids": [
+        "org.kde.kmenuedit.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "micro",
+      "desktop_ids": [
+        "micro.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "miga",
+      "desktop_ids": [
+        "miga-messenger.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "mpv",
+      "desktop_ids": [
+        "mpv.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "neovim",
+      "desktop_ids": [
+        "org.neovim.nvim.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "nvidia-settings",
+      "desktop_ids": [
+        "nvidia-settings.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "obs-studio",
+      "desktop_ids": [
+        "com.obsproject.Studio.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "obsidian",
+      "desktop_ids": [
+        "obsidian.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "octopi",
+      "desktop_ids": [
+        "octopi.desktop",
+        "octopi-cachecleaner.desktop",
+        "octopi-notifier.desktop",
+        "octopi-repoeditor.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "okular",
+      "desktop_ids": [
+        "org.kde.okular.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "onlyoffice",
+      "desktop_ids": [
+        "onlyoffice-desktopeditors.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "openbot",
+      "desktop_ids": [
+        "openbot.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "openjdk-java17",
+      "desktop_ids": [
+        "jconsole-java17-openjdk.desktop",
+        "jshell-java17-openjdk.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "partitionmanager",
+      "desktop_ids": [
+        "org.kde.partitionmanager.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "qbittorrent",
+      "desktop_ids": [
+        "org.qbittorrent.qBittorrent.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "qdbusviewer",
+      "desktop_ids": [
+        "qdbusviewer.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "qt-assistant",
+      "desktop_ids": [
+        "assistant.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "qt-designer",
+      "desktop_ids": [
+        "designer.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "qt-linguist",
+      "desktop_ids": [
+        "linguist.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "qv4l2",
+      "desktop_ids": [
+        "qv4l2.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "qvidcap",
+      "desktop_ids": [
+        "qvidcap.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "scrcpy",
+      "desktop_ids": [
+        "scrcpy.desktop",
+        "scrcpy-console.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "scx-manager",
+      "desktop_ids": [
+        "org.cachyos.scx-manager.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "signal",
+      "desktop_ids": [
+        "signal.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "spectacle",
+      "desktop_ids": [
+        "org.kde.spectacle.desktop",
+        "kde-material-you-colors-screenshot-helper.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "steam",
+      "desktop_ids": [
+        "steam.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "system-monitor",
+      "desktop_ids": [
+        "org.kde.plasma-systemmonitor.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "system-settings",
+      "desktop_ids": [
+        "systemsettings.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "t3-code",
+      "desktop_ids": [
+        "t3code.desktop"
+      ],
+      "light_variant": true
+    },
+    {
+      "stem": "telegram",
+      "desktop_ids": [
+        "org.telegram.desktop.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "tor-browser",
+      "desktop_ids": [
+        "org.torproject.torbrowser-launcher.desktop",
+        "org.torproject.torbrowser-launcher.settings.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "vim",
+      "desktop_ids": [
+        "vim.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "vkcube",
+      "desktop_ids": [
+        "vkcube.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "vkcubepp",
+      "desktop_ids": [
+        "vkcubepp.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "vlc",
+      "desktop_ids": [
+        "vlc.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "volume-control",
+      "desktop_ids": [
+        "org.pulseaudio.pavucontrol.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "warframe",
+      "desktop_ids": [
+        "Warframe.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "whatsapp",
+      "desktop_ids": [
+        "com.ktechpit.whatsie.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "winetricks",
+      "desktop_ids": [
+        "winetricks.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "zed",
+      "desktop_ids": [
+        "dev.zed.Zed.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "zen-browser",
+      "desktop_ids": [
+        "zen.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "zoho-mail",
+      "desktop_ids": [
+        "zoho-mail-desktop.desktop"
+      ],
+      "light_variant": false
+    }
+  ]
+}
