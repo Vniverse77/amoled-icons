@@ -11,7 +11,7 @@ Ready-to-use instructions and prompts for AI agents to install, verify, uninstal
 ## Repository Contract
 
 - **Repo URL:** `https://github.com/Vniverse77/amoled-icons.git` (default branch: `master`)
-- **Asset inventory:** See [`inventory.md`](inventory.md) and [`map/launchers.json`](map/launchers.json) (87 dark `*-amoled.{png,svg}` marks + 8 light `*-amoled-light.{png,svg}` black copies = 95 PNG + 95 SVG, 96 `.desktop` aliases).
+- **Asset inventory:** See [`inventory.md`](inventory.md) and [`map/launchers.json`](map/launchers.json) (92 dark `*-amoled.{png,svg}` marks + 9 light `*-amoled-light.{png,svg}` black copies = 101 PNG + 101 SVG, 101 `.desktop` aliases).
 - **Installer / Uninstaller:** `./install.sh` (supports `--dry-run`, `--icons-dir`, `--apps-dir`, `--state-dir`, `--mode auto|dark|light`, `--no-switcher`, `--no-refresh`) and `./uninstall.sh`.
 - **Light-mode switcher (KDE Plasma):** `scripts/amoled-icon-scheme.py` + `systemd/amoled-icon-scheme.{path,service}`, watching `~/.config/kdeglobals` and switching white marks (`light_variant: true` in `map/launchers.json`) to pure black (`#000000`) when a light scheme is active.
 
@@ -62,7 +62,7 @@ Verify the installed Vniverse77/amoled-icons setup on this machine without chang
    - Confirm the PNG is 1024x1024 RGBA and all four corner pixels (0,0), (1023,0), (0,1023), (1023,1023) have alpha == 0.
    - If a backup exists in `~/.local/share/amoled-icons/backups/`, confirm `[Desktop Entry]` `Exec=` matches the backup byte-for-byte.
 3. Check whether any visible installed `.desktop` launcher is missing from `launchers.json` (list any unmapped apps).
-4. If KDE Plasma is installed, check `systemctl --user status amoled-icon-scheme.path` and confirm the 8 light-variant launchers match the active dark or light color scheme.
+4. If KDE Plasma is installed, check `systemctl --user status amoled-icon-scheme.path` and confirm the 9 light-variant launchers match the active dark or light color scheme.
 5. Report pass/fail per check and list any missing or unmapped launchers.
 ```
 

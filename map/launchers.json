@@ -12,6 +12,13 @@
       "light_variant": false
     },
     {
+      "stem": "alan-wake",
+      "desktop_ids": [
+        "Alan Wake.desktop"
+      ],
+      "light_variant": true
+    },
+    {
       "stem": "ark",
       "desktop_ids": [
         "org.kde.ark.desktop"
@@ -124,6 +131,13 @@
       "light_variant": false
     },
     {
+      "stem": "counter-strike-2",
+      "desktop_ids": [
+        "Counter-Strike 2.desktop"
+      ],
+      "light_variant": false
+    },
+    {
       "stem": "cups",
       "desktop_ids": [
         "cups.desktop"
@@ -209,6 +223,13 @@
       "light_variant": false
     },
     {
+      "stem": "half-life-2",
+      "desktop_ids": [
+        "Half-Life 2.desktop"
+      ],
+      "light_variant": false
+    },
+    {
       "stem": "haruna",
       "desktop_ids": [
         "org.kde.haruna.desktop"
@@ -290,6 +311,13 @@
       "stem": "kwrite",
       "desktop_ids": [
         "org.kde.kwrite.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "left-4-dead",
+      "desktop_ids": [
+        "Left 4 Dead.desktop"
       ],
       "light_variant": false
     },
@@ -469,6 +497,13 @@
       "stem": "qvidcap",
       "desktop_ids": [
         "qvidcap.desktop"
+      ],
+      "light_variant": false
+    },
+    {
+      "stem": "rise-of-the-tomb-raider",
+      "desktop_ids": [
+        "Rise of the Tomb Raider.desktop"
       ],
       "light_variant": false
     },
